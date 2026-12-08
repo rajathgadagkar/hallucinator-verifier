@@ -78,5 +78,5 @@ strict = true
 warn_unused_ignores = true
 
 [[tool.mypy.overrides]]
-module = ["torch", "transformers", "sentence_transformers", "tomli", "tomllib"]
+module = ["torch", "transformers", "sentence_transformers", "tomli", "tomllib", "uvicorn"]
 ignore_missing_imports = true
